@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SaaS Landing Page</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+    <style type="text/tailwindcss">
+      /* Custom CSS: Animasi Floating untuk Mockup */
+      @keyframes floating {
+        0% {
+          transform: translateY(0px);
+        }
+        50% {
+          transform: translateY(-15px);
+        }
+        100% {
+          transform: translateY(0px);
+        }
+      }
+      .float-animation {
+        animation: floating 4s ease-in-out infinite;
+      }
+      /* Custom Blur Background */
+      .glass-bg {
+        background: rgba(15, 23, 42, 0.8);
+        backdrop-filter: blur(12px);
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      }
+    </style>
+  </head>
+  <body class="bg-slate-950 text-white font-sans antialiased">
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 glass-bg py-4">
+      <div class="max-w-7xl mx-auto px-6 flex justify-between items-center">
+        <div
+          class="text-2xl font-bold tracking-tighter bg-gradient-to-r from-blue-400 to-indigo-500 bg-clip-text text-transparent"
+        >
+          SAAS-TECH.
+        </div>
+        <div
+          class="hidden md:flex space-x-8 text-sm font-medium text-slate-400"
+        >
+          <a href="#" class="hover:text-blue-400 transition">Fitur</a>
+          <a href="#" class="hover:text-blue-400 transition">Harga</a>
+          <a href="#" class="hover:text-blue-400 transition">Testimoni</a>
+        </div>
+        <button
+          class="bg-blue-600 hover:bg-blue-700 px-5 py-2 rounded-full text-sm font-bold transition-all shadow-lg shadow-blue-500/20 cursor-pointer"
+        >
+          Mulai Gratis
+        </button>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-32 pb-20 px-6">
+      <div class="max-w-5xl mx-auto text-center">
+        <button
+          class="px-4 py-1.5 rounded-full border border-slate-700 text-xs font-semibold text-blue-400 bg-blue-400/10 mb-6 inline-block cursor-pointer hover:bg-blue-400/20 transition"
+        >
+          🚀 Baru: Integrasi AI Terbaru
+        </button>
+        <h1
+          class="text-5xl md:text-7xl font-extrabold tracking-tight mb-6 leading-[1.1]"
+        >
+          Kelola Workflow Lebih
+          <span
+            class="bg-gradient-to-r from-blue-400 to-indigo-500 bg-clip-text text-transparent"
+            >Cepat & Cerdas.</span
+          >
+        </h1>
+        <p class="text-slate-400 text-lg md:text-xl max-w-2xl mx-auto mb-10">
+          Platform otomatisasi kelas dunia untuk tim modern. Tingkatkan
+          produktivitas hingga 40% dengan sistem berbasis cloud kami.
+        </p>
+        <div class="flex flex-col md:flex-row gap-4 justify-center">
+          <button
+            class="bg-white text-slate-950 px-8 py-4 rounded-xl font-bold hover:bg-slate-200 transition cursor-pointer shadow-lg shadow-white/20"
+          >
+            Daftar Sekarang
+          </button>
+          <button
+            class="border border-slate-700 px-8 py-4 rounded-xl font-bold hover:bg-slate-900 transition cursor-pointer"
+          >
+            Lihat Demo
+          </button>
+        </div>
+      </div>
+
+      <!-- Dashboard Mockup (Floating) -->
+      <div
+        class="max-w-6xl mx-auto mt-20 p-4 bg-slate-900/50 rounded-[2rem] border border-slate-800 float-animation shadow-2xl"
+      >
+        <div
+          class="aspect-video bg-slate-800 rounded-2xl flex items-center justify-center border border-slate-700"
+        >
+          <img
+            src="img/Pemantauan data analitik dan keamanan.png"
+            alt="pemantauan data analitik dan keamanan"
+            class="w-full h-full object-cover rounded-2xl"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Grid -->
+    <section class="py-20 bg-slate-900/30">
+      <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div
+          data-aos="fade-up"
+          data-aos-anchor-placement="bottom-bottom"
+          data-aos-delay="0"
+          class="p-8 rounded-3xl border border-slate-800 hover:border-blue-500/50 transition bg-slate-900/50 group"
+        >
+          <div
+            class="w-12 h-12 bg-blue-500/10 rounded-xl flex items-center justify-center text-blue-500 mb-6 group-hover:scale-110 transition-transform"
+          >
+            📊
+          </div>
+          <h3 class="text-xl font-bold mb-3">Analitik Real-time</h3>
+          <p class="text-slate-400 leading-relaxed">
+            Pantau perkembangan bisnis Anda setiap detik dengan data yang
+            akurat.
+          </p>
+        </div>
+        <div
+          data-aos="fade-up"
+          data-aos-anchor-placement="bottom-bottom"
+          data-aos-delay="100"
+          class="p-8 rounded-3xl border border-slate-800 hover:border-blue-500/50 transition bg-slate-900/50"
+        >
+          <div
+            class="w-12 h-12 bg-indigo-500/10 rounded-xl flex items-center justify-center text-indigo-500 mb-6"
+          >
+            🔒
+          </div>
+          <h3 class="text-xl font-bold mb-3">Keamanan Militer</h3>
+          <p class="text-slate-400 leading-relaxed">
+            Enkripsi end-to-end yang menjaga data sensitif tim Anda tetap aman.
+          </p>
+        </div>
+        <div
+          data-aos="fade-up"
+          data-aos-anchor-placement="bottom-bottom"
+          data-aos-delay="200"
+          class="p-8 rounded-3xl border border-slate-800 hover:border-blue-500/50 transition bg-slate-900/50"
+        >
+          <div
+            class="w-12 h-12 bg-emerald-500/10 rounded-xl flex items-center justify-center text-emerald-500 mb-6"
+          >
+            ☁️
+          </div>
+          <h3 class="text-xl font-bold mb-3">Cloud Otomatis</h3>
+          <p class="text-slate-400 leading-relaxed">
+            Sinkronisasi instan di semua perangkat tanpa jeda sedikitpun.
+          </p>
+        </div>
+      </div>
+    </section>
+    <footer class="bg-slate-950 text-slate-400 py-16 border-t border-slate-900">
+      <div
+        class="max-w-7xl mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-12"
+      >
+        <div class="col-span-2 md:col-span-1">
+          <h2 class="text-white text-2xl font-black tracking-tighter mb-4">
+            SAAS<span class="text-blue-500">.</span>TECH
+          </h2>
+          <p class="text-sm leading-relaxed max-w-xs">
+            Automasi alur kerja Anda dengan teknologi cloud generasi terbaru.
+          </p>
+        </div>
+        <nav aria-label="Product" class="flex flex-col gap-4 text-sm">
+          <h3 class="text-white font-bold uppercase tracking-widest text-xs">
+            Produk
+          </h3>
+          <a href="#" class="hover:text-blue-400 transition">Fitur Utama</a>
+          <a href="#" class="hover:text-blue-400 transition">Integrasi AI</a>
+          <a href="#" class="hover:text-blue-400 transition">Keamanan Data</a>
+        </nav>
+        <nav aria-label="Resources" class="flex flex-col gap-4 text-sm">
+          <h3 class="text-white font-bold uppercase tracking-widest text-xs">
+            Bantuan
+          </h3>
+          <a href="#" class="hover:text-blue-400 transition">Dokumentasi</a>
+          <a href="#" class="hover:text-blue-400 transition">Pusat Bantuan</a>
+          <a href="#" class="hover:text-blue-400 transition">API Reference</a>
+        </nav>
+        <div
+          class="col-span-2 md:col-span-1 border-t md:border-t-0 border-slate-900 pt-8 md:pt-0"
+        >
+          <h3
+            class="text-white font-bold uppercase tracking-widest text-xs mb-4"
+          >
+            Dapatkan Update
+          </h3>
+          <form
+            class="flex rounded-lg overflow-hidden border border-slate-800 focus-within:border-blue-500 transition"
+          >
+            <input
+              type="email"
+              placeholder="Email"
+              class="bg-transparent px-4 py-2 w-full outline-none text-sm"
+            />
+            <button
+              type="submit"
+              class="bg-blue-600 px-4 py-2 text-white font-bold cursor-pointer hover:bg-blue-700 transition"
+            >
+              Join
+            </button>
+          </form>
+        </div>
+      </div>
+    </footer>
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script>
+      AOS.init({
+        duration: 1000, // durasi animasi (ms)
+        offset: 100, // jarak trigger
+      });
+    </script>
+  </body>
+</html>
